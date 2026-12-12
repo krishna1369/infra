@@ -1,5 +1,5 @@
 variable "db_password" {
-  description = "Master password for the RDS PostgreSQL database"
+  description = "Master password for the RDS PostgreSQL database check"
   type        = string
   sensitive   = true
 }
