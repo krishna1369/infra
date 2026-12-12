@@ -35,9 +35,9 @@ module "eks" {
   pod_identity_agent_version    = "v1.3.10-eksbuild.3"
 
   instance_types = ["t3.small"]
-  min_size       = 1
-  max_size       = 3
-  desired_size   = 3
+  min_size       = 3
+  max_size       = 8
+  desired_size   = 5
 }
 
 module "rds" {
@@ -67,6 +67,7 @@ module "ecr" {
     "pharma-ui",
     "supplier-service",
     "qc-service",
+    "new-service"
   ]
 }
 
